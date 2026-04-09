@@ -21,3 +21,7 @@ This is a phishing email.
 - WHOIS
 - VirusTotal
 - URL Unshortener
+
+## 📊 Investigation Workflow
+
+![IOC Workflow](diagrams/ioc_workflow.png)
