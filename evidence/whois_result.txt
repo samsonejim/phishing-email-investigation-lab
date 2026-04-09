@@ -1,0 +1,27 @@
+Domain details
+
+The contact details of this domain are hidden. If you wish to communicate with the Owner and the ACP, press here
+
+REGISTRANT DATA
+Domain name 	libreriacies.es
+state 	Activated
+Identifier 	14765E7-ESNIC-F5
+Registrant 	LIBRERIA PAPELERIA CIES
+Register Date 	17-06-2020
+Expiration Date 	17-06-2026
+Registrar 	SCIP
+
+ADMINISTRATIVE CONTACT PERSON
+Identifier 	15A6622-ESNIC-F5
+Name	Xose Maria Arigibay Torres
+
+TECHNICAL CONTACT PERSON
+Identifier 	15A6622-ESNIC-F5
+Name 	Xose María Argibay Torres 
+
+INVOICING CONTACT PERSON
+
+DNS SERVERS
+Server Name 		IP
+ns34.trevenque.es 	217.18.165.34
+serlogal.arnoia.com 	
