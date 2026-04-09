@@ -2,6 +2,13 @@
 
 This project demonstrates a structured SOC investigation of a phishing email.
 
+## 🧠 Skills Demonstrated
+- Phishing detection & analysis  
+- IOC extraction  
+- OSINT investigation (WHOIS, VirusTotal)  
+- Threat correlation  
+- Security-focused reasoning
+
 ## 📌 Scenario
 An email claiming to be from Microsoft Security Team requested urgent account verification.
 
